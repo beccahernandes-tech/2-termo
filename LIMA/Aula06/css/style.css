@@ -1,0 +1,100 @@
+:root {
+    --branco: #FFFFFF;
+    --botao: #C66A1A;
+    --texto-principal: #2B170D;
+    --texto-especifico: #C66A1A;
+    --fundo-creme: #F3E6D7;
+    --fundo-marrom: #2B170D;
+}
+
+
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #f8f5f5;
+
+}
+
+nav a {
+    color: white;
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    background-color: #FFF9F3;
+    color: #2B170D;
+}
+
+main {
+    margin: 30px;
+}
+
+.banner {
+  display: flex;
+  background-color: #f5e9dc; 
+  width: 100%;
+}
+
+.oi {
+    color: var(--texto-especifico);
+}
+
+.conteudo-texto, .conteudo-imagem {
+  background-color: transparent; 
+  flex: 1;
+}
+.comeco {
+    background-color: #2B170D;
+    color: #FFFFFF;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 23px 8%;
+}
+.sobre {
+    background-color: #FFFFFF;
+    color: #2B170D;
+    margin: 0;
+    padding: 0;
+}
+
+.banner_imagem {
+    background-color: #C66A1A;
+    margin: 0;
+    padding: 0;
+}
+
+.cafes {
+    background-color: #F3E6D7;
+    margin: 0;
+    padding: 0;
+    
+}
+.secao-cabecalho {
+    background-color: #F3E6D7;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+}
+
+.card_cafe {
+    margin: 0;
+    padding: 0;
+    text-align: right;
+}
+
+.paginas {
+    margin: 0;
+    padding: 0;
+
+}
+footer fonte {
+    color: rgb(77, 40, 40); 
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10;
+}
