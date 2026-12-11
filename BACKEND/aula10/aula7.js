@@ -23,9 +23,9 @@ function atualizarMaquina(id, dadosAtualizados) {
         return false;
     }
     //Trava
-    if ('id' in dadosAtualizados && dadosAtualizados.id !== id) {
+    if ('id' in dadosAtualizados && dadosAtualizados.id !== id) { //Nessa linha o código vai verificar se é possivel a atualização do ID
         console.warn("[SEGURANCA] Tentativa de alterar o ID bloqueada. O ID original foi mantido.");
-        delete dadosAtualizados.id;
+        delete dadosAtualizados.id; //Aqui o sistema exclui o comando que ele não pode concluir
     }
     //Mesclar dados atualizados com antigos
     maquinas[indice] = {
@@ -37,6 +37,7 @@ function atualizarMaquina(id, dadosAtualizados) {
     maquinas[indice];
     return true;
 }
+//teste
 console.log("Teste de atualizacao seguro")
 atualizarMaquina(3, {
     setor: "Estampagem Pesada",
