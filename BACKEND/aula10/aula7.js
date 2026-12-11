@@ -16,7 +16,7 @@ function salvarMaquinas(maquinas) {
 //Ativar a trava de segurança do ID 
 function atualizarMaquina(id, dadosAtualizados) {
     const maquinas = carregarDados();
-    const indice = maquinas.fincIndex((m) => m.id === id);
+    const indice = maquinas.findIndex((m) => m.id === id);
 
     if (indice === -1) {
         console.warn(`[AVISO] Maquina com ID ${id} nao foi encontrada.`);
@@ -30,7 +30,7 @@ function atualizarMaquina(id, dadosAtualizados) {
     //Mesclar dados atualizados com antigos
     maquinas[indice] = {
         ...maquinas[indice],
-        ...dadosAtualizados
+        ...dadosAtualizados // ... é o if, pra não ter que ficar escrevendo
     };
     salvarMaquinas(maquinas);
     console.log(`[SUCESSO] Maquina ID ${id} atualizada com sucesso`),
